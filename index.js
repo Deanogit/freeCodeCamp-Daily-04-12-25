@@ -6,3 +6,8 @@
 // If the string contains repeated characters, repeated arrangements should only be counted once.
 // The string will contain only letters (A-Z, a-z).
 // For example, given "abb", return 3 because there's three unique ways to arrange the letters: "abb", "bab", and "bba".
+
+function countPermutations(str) {
+  console.log(str);
+  return str;
+}
