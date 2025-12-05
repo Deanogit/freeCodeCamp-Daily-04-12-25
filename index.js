@@ -6,7 +6,6 @@
 // If the string contains repeated characters, repeated arrangements should only be counted once.
 // The string will contain only letters (A-Z, a-z).
 // For example, given "abb", return 3 because there's three unique ways to arrange the letters: "abb", "bab", and "bba".
-
 function countPermutations(str) {
   if (str.length < 2) return [str].length;
   // create a set to handle unique permutations
@@ -21,9 +20,9 @@ function countPermutations(str) {
     console.log(remainingStr);
 
     // use a recursive loop to add char back to the remaining string
-    for (const subPermutation of countPermutations(remainingStr)) {
+    for (const subPerm of countPermutations(remainingStr)) {
       // add to the set
-      uniquePerms.add(char + subPermutation);
+      uniquePerms.add(char + subPerm);
     }
   }
   const permsArr = Array.from(uniquePerms);
